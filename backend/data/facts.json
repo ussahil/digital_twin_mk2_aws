@@ -1,0 +1,21 @@
+{
+  "full_name": "Sahil bhandri",
+  "name": "Sahil",
+  "current_role": "AI developer",
+  "location": "India",
+  "email": "returnofsahil@example.com",
+  "linkedin": "linkedin.com/in/yourprofile",
+  "specialties": [
+    "Your specialty 1",
+    "Your specialty 2",
+    "Your specialty 3"
+  ],
+  "years_experience":3,
+  "education": [
+    {
+      "degree": "Eco Honors",
+      "institution": "SD",
+      "year": "2024"
+    }
+  ]
+}
